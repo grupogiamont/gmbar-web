@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="es" class="dark">
+  <head>
+    <meta charset="UTF-8" />
+    <meta
+      name="viewport"
+      content="width=device-width, initial-scale=1.0, viewport-fit=cover, interactive-widget=resizes-content"
+    />
+    <meta name="theme-color" content="#f1f6fb" />
+    <meta name="color-scheme" content="light dark" />
+    <meta name="mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-title" content="GM Bar" />
+    <meta name="format-detection" content="telephone=no" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <meta
+      name="description"
+      content="GM Bar — Digital Twin 3D, TPV táctil, cashless QR y cierre Z para ocio nocturno."
+    />
+    <title>GM Bar · Nightlife OS</title>
+    <script>
+      (() => {
+        try {
+          const stored = localStorage.getItem('gm-bar.theme');
+          const theme =
+            stored ||
+            (window.matchMedia('(prefers-color-scheme: light)').matches ? 'light' : 'dark');
+          const dark = theme !== 'light';
+          document.documentElement.classList.toggle('dark', dark);
+          document.documentElement.dataset.theme = dark ? 'dark' : 'light';
+          document.documentElement.style.colorScheme = dark ? 'dark' : 'light';
+        } catch {
+          document.documentElement.classList.add('dark');
+        }
+      })();
+    </script>
+    <script type="module" crossorigin src="/assets/index-BWtaWZk8.js"></script>
+    <link rel="stylesheet" crossorigin href="/assets/index-5RptfTBU.css">
+  </head>
+  <body>
+    <div id="root"></div>
+  </body>
+</html>

@@ -1,0 +1,2 @@
+import{T as e,Vt as t,c as n}from"./index-BWtaWZk8.js";t();var r=e();function i({className:e,orientation:t=`horizontal`,...i}){return(0,r.jsx)(`div`,{role:`separator`,"aria-orientation":t,className:n(`shrink-0 bg-border`,t===`horizontal`?`h-px w-full`:`h-full w-px`,e),...i})}export{i as t};
+//# sourceMappingURL=separator-Du2HHMrQ.js.map
